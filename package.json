@@ -1,0 +1,21 @@
+
+{
+  "name": "bravo-tv-iptv",
+  "version": "1.0.0",
+  "description": "Premium IPTV Player",
+  "main": "index.js",
+  "scripts": {
+    "build": "echo 'Building web assets...'",
+    "cap:sync": "npx cap sync",
+    "android:build": "npx cap add android && npx cap sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "hls.js": "^1.6.15",
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
